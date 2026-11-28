@@ -1,0 +1,6 @@
+# GFPGAN NOTICE（上站用草稿）
+本仓为 TencentARC/GFPGAN 的收编存档（修容，xiurong）。
+- 上游：https://github.com/TencentARC/GFPGAN
+- 许可：腾讯自定义许可（Copyright (C) 2021 THL A29 Limited），原样保留于 LICENSE，未做任何修改
+- 原版 README（含中文版）存档于 docs/README-upstream.md
+- 本仓仅做存档与社区延续，代码底层不做重写
